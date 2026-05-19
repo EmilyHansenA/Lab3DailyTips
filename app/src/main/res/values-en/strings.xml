@@ -1,0 +1,125 @@
+<resources>
+    <string name="app_name">Lab3DailyTips</string>
+
+    <string name="tip1_title">Learn Kotlin Basics</string>
+    <string name="tip1_description">Practice variables and loops.</string>
+    <string name="tip1_full">Spend 30 minutes learning Kotlin syntax and basic concepts.</string>
+
+    <string name="tip2_title">Read Android Docs</string>
+    <string name="tip2_description">Explore RecyclerView documentation.</string>
+    <string name="tip2_full">Understand how adapters and view holders work together.</string>
+
+    <string name="tip3_title">Build Small UI</string>
+    <string name="tip3_description">Create a simple XML layout.</string>
+    <string name="tip3_full">Practice ConstraintLayout and MaterialCardView usage.</string>
+
+    <string name="tip4_title">Practice Git</string>
+    <string name="tip4_description">Commit and push your changes.</string>
+    <string name="tip4_full">Learn proper branching and pull request workflow.</string>
+
+    <string name="tip5_title">Optimize Images</string>
+    <string name="tip5_description">Use WebP or PNG resources.</string>
+    <string name="tip5_full">Keep drawable resources lightweight for performance.</string>
+
+    <string name="tip6_title">Understand RecyclerView</string>
+    <string name="tip6_description">Learn adapters and view holders.</string>
+    <string name="tip6_full">Study how RecyclerView efficiently displays large lists of data.</string>
+
+    <string name="tip7_title">Practice ConstraintLayout</string>
+    <string name="tip7_description">Build flexible XML layouts.</string>
+    <string name="tip7_full">Experiment with constraints to create responsive Android screens.</string>
+
+    <string name="tip8_title">Use Git Branches</string>
+    <string name="tip8_description">Separate features properly.</string>
+    <string name="tip8_full">Create feature branches for each task and use pull requests.</string>
+
+    <string name="tip9_title">Read Logcat</string>
+    <string name="tip9_description">Debug application errors.</string>
+    <string name="tip9_full">Use Logcat to identify crashes and understand stack traces.</string>
+
+    <string name="tip10_title">Optimize Drawables</string>
+    <string name="tip10_description">Keep images lightweight.</string>
+    <string name="tip10_full">Prefer WebP and optimized PNG files for better performance.</string>
+
+    <string name="tip11_title">Practice Kotlin Functions</string>
+    <string name="tip11_description">Write reusable logic.</string>
+    <string name="tip11_full">Create small reusable functions instead of duplicating code.</string>
+
+    <string name="tip12_title">Use Meaningful Names</string>
+    <string name="tip12_description">Improve code readability.</string>
+    <string name="tip12_full">Variables and methods should clearly describe their purpose.</string>
+
+    <string name="tip13_title">Learn Activity Lifecycle</string>
+    <string name="tip13_description">Understand Android states.</string>
+    <string name="tip13_full">Study lifecycle methods like onCreate and onPause carefully.</string>
+
+    <string name="tip14_title">Practice XML Styling</string>
+    <string name="tip14_description">Use themes and resources.</string>
+    <string name="tip14_full">Move colors, dimensions and strings into resource files.</string>
+
+    <string name="tip15_title">Use RecyclerView Clicks</string>
+    <string name="tip15_description">Handle item interactions.</string>
+    <string name="tip15_full">Implement click listeners to open detail screens from list items.</string>
+
+    <string name="tip16_title">Learn REST API Basics</string>
+    <string name="tip16_description">Understand client-server communication.</string>
+    <string name="tip16_full">Study HTTP methods, JSON responses and API request structure.</string>
+
+    <string name="tip17_title">Practice RecyclerView Design</string>
+    <string name="tip17_description">Improve list item appearance.</string>
+    <string name="tip17_full">Experiment with MaterialCardView, spacing and rounded corners.</string>
+
+    <string name="tip18_title">Write Cleaner Code</string>
+    <string name="tip18_description">Reduce duplicated logic.</string>
+    <string name="tip18_full">Refactor repeated code into reusable methods and classes.</string>
+
+    <string name="tip19_title">Test Screen Rotation</string>
+    <string name="tip19_description">Check state persistence.</string>
+    <string name="tip19_full">Ensure your application correctly handles orientation changes.</string>
+
+    <string name="tip20_title">Understand Intents</string>
+    <string name="tip20_description">Navigate between screens.</string>
+    <string name="tip20_full">Practice explicit intents and passing data between activities.</string>
+
+    <string name="tip21_title">Use Resource Files</string>
+    <string name="tip21_description">Organize application resources.</string>
+    <string name="tip21_full">Store strings, colors and dimensions inside dedicated XML files.</string>
+
+    <string name="tip22_title">Learn View Binding</string>
+    <string name="tip22_description">Reduce findViewById usage.</string>
+    <string name="tip22_full">Understand how View Binding improves code readability and safety.</string>
+
+    <string name="tip23_title">Optimize Layouts</string>
+    <string name="tip23_description">Avoid deep nesting.</string>
+    <string name="tip23_full">Keep XML layouts simple for better rendering performance.</string>
+
+    <string name="tip24_title">Study Material Design</string>
+    <string name="tip24_description">Follow Android UI guidelines.</string>
+    <string name="tip24_full">Use consistent spacing, typography and card components.</string>
+
+    <string name="tip25_title">Practice Debugging</string>
+    <string name="tip25_description">Find issues efficiently.</string>
+    <string name="tip25_full">Use breakpoints and Logcat to debug application behavior.</string>
+
+    <string name="tip26_title">Learn About Activities</string>
+    <string name="tip26_description">Understand Android screens.</string>
+    <string name="tip26_full">Study how activities are created and destroyed by the system.</string>
+
+    <string name="tip27_title">Use Meaningful Commits</string>
+    <string name="tip27_description">Write semantic commit messages.</string>
+    <string name="tip27_full">Use commit names like feat, fix and refactor for clarity.</string>
+
+    <string name="tip28_title">Practice Responsive Design</string>
+    <string name="tip28_description">Support multiple screen sizes.</string>
+    <string name="tip28_full">Test layouts on phones and tablets with different resolutions.</string>
+
+    <string name="tip29_title">Handle User Input</string>
+    <string name="tip29_description">Work with interactive elements.</string>
+    <string name="tip29_full">Practice EditText, Button and click listener interactions.</string>
+
+    <string name="tip30_title">Review Your Project</string>
+    <string name="tip30_description">Check application quality.</string>
+    <string name="tip30_full">Test navigation, layouts and resources before submitting your work.</string>
+
+    <string name="day_format">Day %1$d</string>
+</resources>
