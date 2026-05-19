@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Lab3DailyTips</string>
+
+    <string name="tip1_title">Изучай основы Kotlin</string>
+    <string name="tip1_description">Практикуй переменные и циклы.</string>
+    <string name="tip1_full">Потрать 30 минут на изучение синтаксиса Kotlin и базовых концепций.</string>
+
+    <string name="tip2_title">Читай Android документацию</string>
+    <string name="tip2_description">Изучи документацию RecyclerView.</string>
+    <string name="tip2_full">Разберись как адаптеры и view holder работают вместе.</string>
+
+    <string name="tip3_title">Создай простой UI</string>
+    <string name="tip3_description">Сделай простой XML layout.</string>
+    <string name="tip3_full">Практикуй использование ConstraintLayout и MaterialCardView.</string>
+
+    <string name="tip4_title">Практикуй Git</string>
+    <string name="tip4_description">Делай commit и push изменений.</string>
+    <string name="tip4_full">Изучи правильную работу с ветками и pull request.</string>
+
+    <string name="tip5_title">Оптимизируй изображения</string>
+    <string name="tip5_description">Используй WebP или PNG.</string>
+    <string name="tip5_full">Держи drawable ресурсы легкими для лучшей производительности.</string>
+
+    <string name="tip6_title">Изучи RecyclerView</string>
+    <string name="tip6_description">Разберись с adapter и view holder.</string>
+    <string name="tip6_full">Изучи как RecyclerView эффективно отображает большие списки данных.</string>
+
+    <string name="tip7_title">Практикуй ConstraintLayout</string>
+    <string name="tip7_description">Создавай гибкие XML layouts.</string>
+    <string name="tip7_full">Экспериментируй с constraints для адаптивных экранов Android.</string>
+
+    <string name="tip8_title">Используй Git ветки</string>
+    <string name="tip8_description">Разделяй фичи правильно.</string>
+    <string name="tip8_full">Создавай отдельные ветки для задач и используй pull requests.</string>
+
+    <string name="tip9_title">Читай Logcat</string>
+    <string name="tip9_description">Отлаживай ошибки приложения.</string>
+    <string name="tip9_full">Используй Logcat для поиска причин падений и анализа stack trace.</string>
+
+    <string name="tip10_title">Оптимизируй drawables</string>
+    <string name="tip10_description">Используй легкие изображения.</string>
+    <string name="tip10_full">Предпочитай WebP и оптимизированные PNG для лучшей производительности.</string>
+
+    <string name="tip11_title">Практикуй Kotlin функции</string>
+    <string name="tip11_description">Пиши переиспользуемую логику.</string>
+    <string name="tip11_full">Создавай небольшие функции вместо дублирования кода.</string>
+
+    <string name="tip12_title">Используй понятные названия</string>
+    <string name="tip12_description">Улучшай читаемость кода.</string>
+    <string name="tip12_full">Названия переменных и методов должны четко описывать их назначение.</string>
+
+    <string name="tip13_title">Изучи жизненный цикл Activity</string>
+    <string name="tip13_description">Понимай состояния Android.</string>
+    <string name="tip13_full">Внимательно изучи методы жизненного цикла, такие как onCreate и onPause.</string>
+
+    <string name="tip14_title">Практикуй XML стили</string>
+    <string name="tip14_description">Используй темы и ресурсы.</string>
+    <string name="tip14_full">Выноси цвета, размеры и строки в resource файлы.</string>
+
+    <string name="tip15_title">Используй клики RecyclerView</string>
+    <string name="tip15_description">Обрабатывай взаимодействие с элементами.</string>
+    <string name="tip15_full">Реализуй click listeners для открытия detail screen из списка.</string>
+
+    <string name="tip16_title">Изучи основы REST API</string>
+    <string name="tip16_description">Пойми взаимодействие клиента и сервера.</string>
+    <string name="tip16_full">Изучи HTTP методы, JSON ответы и структуру API запросов.</string>
+
+    <string name="tip17_title">Практикуй дизайн RecyclerView</string>
+    <string name="tip17_description">Улучши внешний вид элементов списка.</string>
+    <string name="tip17_full">Экспериментируй с MaterialCardView, отступами и закругленными углами.</string>
+
+    <string name="tip18_title">Пиши более чистый код</string>
+    <string name="tip18_description">Уменьшай дублирование логики.</string>
+    <string name="tip18_full">Рефактори повторяющийся код в переиспользуемые методы и классы.</string>
+
+    <string name="tip19_title">Тестируй поворот экрана</string>
+    <string name="tip19_description">Проверяй сохранение состояния.</string>
+    <string name="tip19_full">Убедись что приложение корректно обрабатывает смену ориентации.</string>
+
+    <string name="tip20_title">Изучи Intents</string>
+    <string name="tip20_description">Переключайся между экранами.</string>
+    <string name="tip20_full">Практикуй explicit intents и передачу данных между activity.</string>
+
+    <string name="tip21_title">Используй resource файлы</string>
+    <string name="tip21_description">Организуй ресурсы приложения.</string>
+    <string name="tip21_full">Храни строки, цвета и размеры в отдельных XML файлах.</string>
+
+    <string name="tip22_title">Изучи View Binding</string>
+    <string name="tip22_description">Уменьши использование findViewById.</string>
+    <string name="tip22_full">Пойми как View Binding улучшает читаемость и безопасность кода.</string>
+
+    <string name="tip23_title">Оптимизируй layouts</string>
+    <string name="tip23_description">Избегай глубокой вложенности.</string>
+    <string name="tip23_full">Держи XML layouts простыми для лучшей производительности.</string>
+
+    <string name="tip24_title">Изучи Material Design</string>
+    <string name="tip24_description">Следуй Android UI рекомендациям.</string>
+    <string name="tip24_full">Используй единые отступы, типографику и карточки.</string>
+
+    <string name="tip25_title">Практикуй debugging</string>
+    <string name="tip25_description">Эффективно находи ошибки.</string>
+    <string name="tip25_full">Используй breakpoints и Logcat для отладки приложения.</string>
+
+    <string name="tip26_title">Изучи Activity</string>
+    <string name="tip26_description">Пойми Android экраны.</string>
+    <string name="tip26_full">Изучи как activity создаются и уничтожаются системой.</string>
+
+    <string name="tip27_title">Используй понятные commits</string>
+    <string name="tip27_description">Пиши semantic commit сообщения.</string>
+    <string name="tip27_full">Используй commit типы feat, fix и refactor для понятности.</string>
+
+    <string name="tip28_title">Практикуй адаптивный дизайн</string>
+    <string name="tip28_description">Поддерживай разные размеры экранов.</string>
+    <string name="tip28_full">Тестируй layouts на телефонах и планшетах с разными разрешениями.</string>
+
+    <string name="tip29_title">Обрабатывай ввод пользователя</string>
+    <string name="tip29_description">Работай с интерактивными элементами.</string>
+    <string name="tip29_full">Практикуй работу с EditText, Button и click listener.</string>
+
+    <string name="tip30_title">Проверь свой проект</string>
+    <string name="tip30_description">Оцени качество приложения.</string>
+    <string name="tip30_full">Проверь навигацию, layouts и ресурсы перед сдачей работы.</string>
+
+    <string name="day_format">День %1$d</string>
+
+</resources>
